@@ -8,10 +8,9 @@
 <title>Micah Ash | Cybersecurity</title>
 <meta name="description" content="Micah Ash: cybersecurity projects and experience.">
 <style>
-:root{--bg:#fafaf8;--fg:#1c2127;--mute:#5d6772;--line:#dfe2e0;--card:#fff;--accent:#0b6e69}
-@media (prefers-color-scheme:dark){:root{--bg:#11161a;--fg:#e6e9ea;--mute:#98a4ad;--line:#2a333a;--card:#171e23;--accent:#4fc3b8}}
+:root{--fg:#eceae8;--mute:#b3aeb2;--line:#3a353b;--card:#191619;--accent:#f2a266;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+body{margin:0;background:#141214;color:var(--fg);font:16px/1.6 system-ui,sans-serif}
 main{max-width:760px;margin:0 auto;padding:48px 20px}
 h1{margin:0;font-size:2.4rem;line-height:1.2}
 h2{margin:48px 0 16px;padding-bottom:6px;border-bottom:1px solid var(--line);font-size:1.3rem}
@@ -22,6 +21,9 @@ nav a{margin-right:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:16px}
 article{margin-bottom:20px}
 .tags span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:0 8px;margin:0 6px 6px 0;font-size:.85rem}
+body::before{content:"";position:fixed;inset:0;height:100lvh;z-index:-1;background:url(background.jpg) center/cover no-repeat}
+header,article,.card,main>.tags{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+h2{display:table;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 16px}
 </style>
 </head>
 <body>
